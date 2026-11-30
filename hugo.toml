@@ -6,11 +6,28 @@ canonifyURLs = true
 enableEmoji = true
 enableRobotsTXT = true
 
+[pagination]
+  pagerSize = 10
+
 [[menus.main]]
 name = 'Home'
 pageRef = '/'
 weight = 10
 
+[[menus.main]]
+name = 'Blog'
+pageRef = '/posts/'
+weight = 20
+
+[[menus.main]]
+name = 'Tags'
+pageRef = '/tags/'
+weight = 30
+
+[[menus.main]]
+name = 'About'
+pageRef = '/about/'
+weight = 40
 
 [module]
   [module.hugoVersion]
@@ -20,19 +37,23 @@ weight = 10
     path = 'github.com/elecbrandy/freshpink'
 
 [params]
-description = 'Personal showcase for Fabio Scotto di Santolo'
-primaryColor = '#fa8b84'
+description = 'Online CV and learning journal of Fabio Scotto di Santolo — Senior Software Developer.'
+primaryColor = '#0969da'
 math = false
 githubUsername = 'fscotto'
 showGithubChart = true
 showMainImage = false
 copyright = 'Copyright © 2026 Fabio Scotto di Santolo'
+# Optional Google Analytics: set a real measurement ID here to enable it (e.g. 'G-XXXXXXX').
+# gaId = ''
 
 [taxonomies]
 tag = 'tags'
-category = 'categories'
-series = 'series'
 
 [markup]
 [markup.goldmark.renderer]
 unsafe = true
+
+[markup.highlight]
+noClasses = false
+

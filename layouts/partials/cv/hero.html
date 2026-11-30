@@ -1,0 +1,26 @@
+{{- $cv := site.Data.cv -}}
+<section class="hero">
+  {{- with $cv.avatar }}
+  <img class="avatar" src="{{ . | relURL }}" alt="Portrait of {{ $cv.name }}" width="96" height="96">
+  {{- end }}
+  <div class="hero-body">
+    <h1 class="hero-name">{{ $cv.name | default site.Title }}</h1>
+    {{- with $cv.role }}
+    <p class="hero-role">{{ . }}</p>
+    {{- end }}
+    {{- with $cv.location }}
+    <p class="hero-location">{{ partial "icon.html" "map-pin" }}{{ . }}</p>
+    {{- end }}
+    {{- with $cv.tagline }}
+    <p class="hero-tagline">{{ . }}</p>
+    {{- end }}
+    {{- with $cv.passion }}
+    <p class="hero-passion"><span class="prompt">$</span> {{ . }}</p>
+    {{- end }}
+    <div class="hero-links">
+      {{- range $cv.links }}
+      <a href="{{ .url }}" target="_blank" rel="noopener noreferrer">{{ partial "icon.html" .icon }}{{ .label }}</a>
+      {{- end }}
+    </div>
+  </div>
+</section>

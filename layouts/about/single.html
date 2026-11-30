@@ -1,0 +1,24 @@
+{{ define "main" }}
+  {{ partial "cv/hero.html" . }}
+
+  <section class="cv-section" id="profile">
+    <div class="prose">{{ .Content }}</div>
+  </section>
+
+  {{ partial "cv/experience.html" . }}
+  {{ partial "cv/skills.html" . }}
+  {{ partial "cv/projects.html" . }}
+  {{ partial "cv/education.html" . }}
+  {{ partial "cv/contact.html" . }}
+  {{ partial "cv/github.html" . }}
+
+  <section class="cv-section" id="get-in-touch">
+    <h2 class="section-title">Get in touch</h2>
+    <p class="git-text">The best places to find me online:</p>
+    <div class="hero-links">
+      {{- range site.Data.cv.links }}
+      <a href="{{ .url }}" target="_blank" rel="noopener noreferrer">{{ partial "icon.html" .icon }}{{ .label }}</a>
+      {{- end }}
+    </div>
+  </section>
+{{ end }}

@@ -1,0 +1,14 @@
+{{- $posts := first 5 (where site.RegularPages "Type" "posts") -}}
+{{- if $posts }}
+<section class="cv-section" id="latest-posts">
+  <div class="section-head">
+    <h2 class="section-title">Latest posts</h2>
+    <a class="see-all" href="{{ "posts/" | relURL }}">View all →</a>
+  </div>
+  <div class="post-list">
+    {{- range $posts }}
+    {{ partial "post-card.html" . }}
+    {{- end }}
+  </div>
+</section>
+{{- end }}

@@ -1,0 +1,170 @@
+# -------------------------------------------------------------------
+# CV data — single source of truth for the homepage curriculum.
+# Edit this file to update the online CV; no template changes needed.
+# Source: LinkedIn profile export (Profile.pdf), November 2026.
+# -------------------------------------------------------------------
+
+name: 'Fabio Scotto di Santolo'
+role: 'Senior Software Developer'
+location: 'Civitavecchia, Italy'
+avatar: '/images/avatar.jpg'
+tagline: >-
+  Java & Spring Boot · DevOps, CI/CD and Linux infrastructure.
+passion: >-
+  System programmer at heart — C, the UNIX API, and small tools that do one
+  thing well.
+
+# Social / professional links shown in the hero and the footer.
+links:
+  - label: 'GitHub'
+    url: 'https://github.com/fscotto'
+    icon: 'github'
+  - label: 'LinkedIn'
+    url: 'https://www.linkedin.com/in/fabio-scotto-di-santolo'
+    icon: 'linkedin'
+  - label: 'Gitea'
+    url: 'https://git.fscotto.co/fscotto'
+    icon: 'git-branch'
+
+# Work experience, newest first.
+experience:
+  - company: 'Sistemi Informativi, an IBM Company'
+    role: 'Senior Software Engineer'
+    period: 'May 2026 — Present'
+    location: 'Rome, Italy'
+    description: >-
+      Back-end development and infrastructure work on SIPO, Roma Capitale's
+      platform for registry, civil-status and electoral records, with
+      integration into the national ANSC registry system.
+    highlights:
+      - 'Configured the new SIPO infrastructure on Rancher and manages the environment where Java 25 / Spring Boot 4.x services are deployed.'
+      - 'Performed analysis and reverse engineering on the legacy system, maintaining Java 11 / Spring Boot 2.x microservices containerized with Docker.'
+      - 'Owns builds and releases, resolves build and deployment issues and provides architectural support (Maven, Git, Oracle Database, Redis).'
+      - 'Uses AI agents to support software development activities.'
+
+  - company: 'Tecnolife — The Innovation Factory'
+    role: 'Senior Software Developer'
+    period: 'Jan 2025 — May 2026'
+    location: 'Rome, Italy'
+    description: >-
+      Developed Java microservices for public administration with Spring Boot 3
+      and REST APIs; earlier fixed front-end and back-end bugs on a weather
+      forecasting web application.
+    highlights:
+      - 'Stack: Java 17/21, Spring Boot 3, REST, Docker, Flyway, MapStruct, PostgreSQL, Oracle Database, Redis and SonarQube.'
+      - 'Clients: Trentino Digitale and the Ministry of Culture / Emilia-Romagna Region (Dedagroup projects).'
+      - 'Used AI agents to support software development activities.'
+
+  - company: 'Tech Gap Italia'
+    role: 'Senior Software Developer'
+    period: 'Jul 2022 — Jan 2025'
+    location: 'Milan, Italy'
+    description: >-
+      Contributed to the re-engineering of UniCredit's payment validation
+      system, rewriting the C2B workflow as an event-driven architecture with
+      Java, Quarkus and Apache ActiveMQ Artemis.
+    highlights:
+      - 'Worked in an OpenShift environment with Jenkins and Tekton for CI/CD, plus Argo CD and Ansible in the release and automation stack.'
+      - 'Clients: UniCredit and FIT (Red Hat projects).'
+      - 'Stack: Java 11/17, Quarkus, OpenShift, Jenkins, Tekton, Argo CD, Ansible, Apache ActiveMQ Artemis and SonarQube.'
+
+  - company: 'Digitouch'
+    role: 'Application Engineer'
+    period: 'Oct 2020 — Jul 2022'
+    location: 'Rome, Italy'
+    description: >-
+      Managed Docker infrastructure and database maintenance across
+      development, test and production environments for Fondo Casella, where he
+      also developed the document management service; implemented a Kafka retry
+      mechanism for Doxee's invoicing system.
+    highlights:
+      - 'Clients: Fondo Casella, Doxee, INPS (Almaviva) and the Ministry of the Interior (Accenture).'
+      - 'Stack: Docker, Java 8/11, Spring Boot, OpenAPI, JBoss AS, Apache Kafka, PostgreSQL, Oracle Database, Microsoft SQL Server and SonarQube.'
+
+  - company: 'NIUMA'
+    role: 'Software Developer'
+    period: 'Oct 2017 — Sep 2020'
+    location: 'Rome, Italy'
+    description: >-
+      Worked on Java batch applications and data-access code on Oracle Database
+      for Sogei, handling interventions autonomously and collaborating with
+      other developers on larger projects.
+    highlights:
+      - 'Client: Sogei (NTT Data).'
+      - 'Stack: Java, Java EE (Servlet, EJB 3, JSP, JAX-WS), JavaScript, IBM WebSphere 7/8.5, IBM Rational Application Developer 9, Git, JDBC, MyBatis 3 and Oracle Database.'
+
+  - company: 'LaserNet'
+    role: 'Software Developer'
+    period: 'Jun 2016 — Sep 2017'
+    location: 'Rome, Italy'
+    description: >-
+      Worked on Java batch processes and Oracle Database data-access code for
+      Sogei, handling interventions mostly autonomously with periods of team
+      collaboration.
+    highlights:
+      - 'Client: Sogei (NTT Data).'
+      - 'Stack: Java, Java EE (JSP, Servlet, EJB 3), JavaScript, JSF 2, RichFaces, MyBatis 3, JDBC, IBM WebSphere 7/8.5, IBM Rational Application Developer 7/9, SVN, Git and Oracle Database.'
+
+  - company: 'ThinkOpen Srl'
+    role: 'Software Developer'
+    period: 'Feb 2016 — May 2016'
+    location: 'Garlasco / Milan, Italy'
+    description: >-
+      Supported the application team on JSF for the Eni project, then joined
+      the data-migration team developing Java batch processes.
+    highlights:
+      - 'Client: Eni (Reply).'
+      - 'Stack: Java, JSF 2, PrimeFaces, Spring IoC, Spring Data, JPA 2.0, Hibernate 4.2, Oracle Database, Oracle WebLogic 10, Git, Maven and JUnit 4.'
+
+education:
+  - school: 'ITIS G. Marconi'
+    degree: 'High school diploma — Electronics and Telecommunications'
+    period: ''
+
+certifications:
+  - name: 'Oracle Certified Associate, Java SE 8 Programmer'
+
+skills:
+  - group: 'Languages'
+    items: ['Java 8–25', 'Go', 'C', 'Python', 'Shell', 'SQL', 'JavaScript']
+  - group: 'Frameworks'
+    items: ['Spring Boot 2/3/4', 'Quarkus', 'JEE', 'MapStruct', 'JSF / PrimeFaces', 'Angular']
+  - group: 'Data & Messaging'
+    items: ['PostgreSQL', 'Oracle DB', 'SQL Server', 'Redis', 'Kafka', 'ActiveMQ Artemis', 'Flyway']
+  - group: 'DevOps & Tooling'
+    items: ['Docker', 'Kubernetes', 'Rancher', 'OpenShift', 'Jenkins', 'Tekton', 'Argo CD', 'Ansible', 'SonarQube', 'Git']
+  - group: 'Practices'
+    items: ['REST APIs & OpenAPI', 'Microservices', 'Event-driven architecture', 'CI/CD', 'Testing', 'Clean code', 'Problem solving', 'AI-assisted development']
+
+projects:
+  - name: 'fsnap'
+    url: 'https://github.com/fscotto/fsnap'
+    description: >-
+      Command-line tool written in C that snapshots directory trees and
+      detects filesystem changes over time.
+    tech: ['C']
+  - name: 'infra'
+    url: 'https://github.com/fscotto/infra'
+    description: >-
+      Personal Infrastructure as Code — Ansible-managed dotfiles and system
+      configuration for Fedora, Rocky Linux and WSL machines.
+    tech: ['Ansible', 'Python']
+  - name: 'linux-system-programming'
+    url: 'https://git.fscotto.co/fscotto/linux-system-programming'
+    description: >-
+      Exercises and experiments from my system programming journey — hands-on
+      practice with the UNIX API in C.
+    tech: ['C']
+
+languages:
+  - name: 'Italian'
+    level: 'Native'
+  - name: 'English'
+    level: 'Professional working proficiency'
+
+interests:
+  - 'Open source & Linux advocacy'
+  - 'System programming in C'
+  - 'UNIX philosophy'
+  - 'Rock & metal music'
+  - 'Anime'

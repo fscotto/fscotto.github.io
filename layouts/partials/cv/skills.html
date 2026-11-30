@@ -1,0 +1,17 @@
+{{- with site.Data.cv.skills }}
+<section class="cv-section" id="skills">
+  <h2 class="section-title">Skills</h2>
+  <div class="skill-groups">
+    {{- range . }}
+    <div class="skill-group">
+      <h3 class="skill-group-title">{{ .group }}</h3>
+      <ul class="chips">
+        {{- range .items }}
+        <li class="chip">{{ . }}</li>
+        {{- end }}
+      </ul>
+    </div>
+    {{- end }}
+  </div>
+</section>
+{{- end }}

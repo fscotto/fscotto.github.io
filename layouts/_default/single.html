@@ -1,0 +1,44 @@
+{{ define "main" }}
+<article class="post">
+  <header class="post-header">
+    <a class="back-link" href="{{ "posts/" | relURL }}">← All posts</a>
+    <h1 class="post-title">{{ .Title }}</h1>
+    <div class="post-meta">
+      <span>{{ partial "icon.html" "calendar" }}<time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date | time.Format "January 2, 2006" }}</time></span>
+      <span aria-hidden="true">·</span>
+      <span>{{ partial "icon.html" "clock" }}{{ .ReadingTime }} min read</span>
+    </div>
+    {{- with .GetTerms "tags" }}
+    <div class="tag-row">
+      {{- range . }}
+      <a class="chip chip-link" href="{{ .RelPermalink }}"># {{ .LinkTitle }}</a>
+      {{- end }}
+    </div>
+    {{- end }}
+  </header>
+  <div class="prose">{{ .Content }}</div>
+</article>
+
+{{- $prev := .Prev }}
+{{- $next := .Next }}
+{{- if or $prev $next }}
+<nav class="post-nav" aria-label="Post navigation">
+  {{- with $prev }}
+  <a class="post-nav-link" href="{{ .RelPermalink }}">
+    <span class="post-nav-label">← Previous</span>
+    <span class="post-nav-title">{{ .Title }}</span>
+  </a>
+  {{- else }}
+  <span></span>
+  {{- end }}
+  {{- with $next }}
+  <a class="post-nav-link align-right" href="{{ .RelPermalink }}">
+    <span class="post-nav-label">Next →</span>
+    <span class="post-nav-title">{{ .Title }}</span>
+  </a>
+  {{- else }}
+  <span></span>
+  {{- end }}
+</nav>
+{{- end }}
+{{ end }}

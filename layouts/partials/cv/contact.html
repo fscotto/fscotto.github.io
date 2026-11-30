@@ -1,0 +1,22 @@
+<div class="cv-two-col">
+  {{- with site.Data.cv.languages }}
+  <section class="cv-section" id="languages">
+    <h2 class="section-title">Languages</h2>
+    <ul class="lang-list">
+      {{- range . }}
+      <li><span>{{ .name }}</span><span class="muted">{{ .level }}</span></li>
+      {{- end }}
+    </ul>
+  </section>
+  {{- end }}
+  {{- with site.Data.cv.interests }}
+  <section class="cv-section" id="interests">
+    <h2 class="section-title">Interests</h2>
+    <ul class="chips">
+      {{- range . }}
+      <li class="chip">{{ . }}</li>
+      {{- end }}
+    </ul>
+  </section>
+  {{- end }}
+</div>

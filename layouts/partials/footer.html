@@ -1,0 +1,11 @@
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-links">
+      {{- range site.Data.cv.links }}
+        <a href="{{ .url }}" target="_blank" rel="noopener noreferrer" title="{{ .label }}" aria-label="{{ .label }}">{{ partial "icon.html" .icon }}</a>
+      {{- end }}
+      <a href="{{ "index.xml" | absURL }}" title="RSS feed" aria-label="RSS feed">{{ partial "icon.html" "rss" }}</a>
+    </div>
+    <p class="footer-note">{{ site.Params.copyright }} · Built with <a href="https://gohugo.io/" target="_blank" rel="noopener noreferrer">Hugo</a></p>
+  </div>
+</footer>

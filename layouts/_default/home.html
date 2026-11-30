@@ -1,0 +1,11 @@
+{{ define "main" }}
+  {{ partial "cv/hero.html" . }}
+
+  {{- with .Content }}
+  <section class="cv-section" id="intro">
+    <div class="prose intro">{{ . }}</div>
+  </section>
+  {{- end }}
+
+  {{ partial "cv/latest-posts.html" . }}
+{{ end }}

@@ -1,0 +1,43 @@
+{{ define "main" }}
+  {{- if eq .Kind "taxonomy" }}
+  <header class="page-header">
+    <h1>{{ .Title }}</h1>
+    <p class="page-sub">Browse the journal by topic — each tag collects the notes on that subject.</p>
+  </header>
+  <ul class="term-list">
+    {{- range .Data.Terms.ByCount }}
+    <li>
+      <a class="term-link" href="{{ .Page.RelPermalink }}">{{ .Page.Title }} <span class="term-count">{{ .Count }}</span></a>
+    </li>
+    {{- end }}
+  </ul>
+  {{- else }}
+  <header class="page-header">
+    <h1>{{ .Title }}</h1>
+    {{- with .Content }}
+    <div class="page-intro">{{ . }}</div>
+    {{- end }}
+  </header>
+  <div class="post-list">
+    {{- range .Paginator.Pages }}
+    {{ partial "post-card.html" . }}
+    {{- end }}
+  </div>
+  {{- $paginator := .Paginator }}
+  {{- if gt $paginator.TotalPages 1 }}
+  <nav class="pagination" aria-label="Pagination">
+    {{- with $paginator.Prev }}
+    <a class="page-link" href="{{ .URL }}">← Newer</a>
+    {{- else }}
+    <span></span>
+    {{- end }}
+    <span class="page-indicator">Page {{ $paginator.PageNumber }} of {{ $paginator.TotalPages }}</span>
+    {{- with $paginator.Next }}
+    <a class="page-link" href="{{ .URL }}">Older →</a>
+    {{- else }}
+    <span></span>
+    {{- end }}
+  </nav>
+  {{- end }}
+  {{- end }}
+{{ end }}

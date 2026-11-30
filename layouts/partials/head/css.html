@@ -1,0 +1,13 @@
+{{ $main := resources.Get "css/main.css" }}
+{{ $chromaLight := resources.Get "css/chroma-light.css" }}
+{{ $chromaDarkScoped := resources.Get "css/chroma-dark-scoped.css" }}
+{{ $min600 := resources.Get "css/min600.css" }}
+
+{{ $styles := slice $main $chromaLight $chromaDarkScoped $min600 | resources.Concat "css/style.css" }}
+
+{{ if hugo.IsProduction }}
+  {{ $styles = $styles | resources.Minify | resources.Fingerprint }}
+{{ end }}
+
+<link rel="stylesheet" href="{{ $styles.RelPermalink }}"
+      {{ if hugo.IsProduction }}integrity="{{ $styles.Data.Integrity }}"{{ end }}>

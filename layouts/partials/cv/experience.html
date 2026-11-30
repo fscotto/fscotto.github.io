@@ -1,0 +1,36 @@
+{{- with site.Data.cv.experience }}
+<section class="cv-section" id="experience">
+  <h2 class="section-title">Experience</h2>
+  <ol class="timeline">
+    {{- range . }}
+    {{- $e := . }}
+    <li class="timeline-item">
+      <header class="timeline-header">
+        <div>
+          <h3 class="timeline-role">{{ $e.role }}</h3>
+          <p class="timeline-company">
+            {{- with $e.url }}<a href="{{ . }}" target="_blank" rel="noopener noreferrer">{{ end }}
+            {{- $e.company -}}
+            {{- if $e.url }}</a>{{ end -}}
+          </p>
+        </div>
+        <span class="timeline-period">{{ $e.period }}</span>
+      </header>
+      {{- with $e.location }}
+      <p class="timeline-location">{{ partial "icon.html" "map-pin" }}{{ . }}</p>
+      {{- end }}
+      {{- with $e.description }}
+      <p class="timeline-desc">{{ . }}</p>
+      {{- end }}
+      {{- with $e.highlights }}
+      <ul class="timeline-highlights">
+        {{- range . }}
+        <li>{{ . }}</li>
+        {{- end }}
+      </ul>
+      {{- end }}
+    </li>
+    {{- end }}
+  </ol>
+</section>
+{{- end }}

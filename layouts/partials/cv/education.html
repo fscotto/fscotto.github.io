@@ -1,0 +1,31 @@
+{{- with site.Data.cv.education }}
+<section class="cv-section" id="education">
+  <h2 class="section-title">Education</h2>
+  <ul class="edu-list">
+    {{- range . }}
+    <li class="edu-item">
+      <div>
+        <h3 class="edu-school">{{ .school }}</h3>
+        {{- with .degree }}
+        <p class="edu-degree">{{ . }}</p>
+        {{- end }}
+      </div>
+      {{- with .period }}
+      <span class="edu-period">{{ . }}</span>
+      {{- end }}
+    </li>
+    {{- end }}
+  </ul>
+</section>
+{{- end }}
+
+{{- with site.Data.cv.certifications }}
+<section class="cv-section" id="certifications">
+  <h2 class="section-title">Certifications</h2>
+  <ul class="chips">
+    {{- range . }}
+    <li class="chip">{{ .name }}</li>
+    {{- end }}
+  </ul>
+</section>
+{{- end }}

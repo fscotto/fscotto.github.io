@@ -1,0 +1,37 @@
+@media (max-width: 640px) {
+  main.container { padding: 1.75rem 1.25rem 2.5rem; }
+
+  .header-inner { padding: 0 1.25rem; }
+  .site-nav { gap: 0.8rem; }
+  .brand { font-size: 0.85rem; }
+
+  .hero {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1rem;
+  }
+  .avatar { width: 5.5rem; height: 5.5rem; }
+  .hero-name { font-size: 1.6rem; }
+
+  .cv-two-col { grid-template-columns: 1fr; gap: 0; }
+  .cv-two-col .cv-section { margin: 2.75rem 0; }
+  .cv-two-col .cv-section:first-child { margin-top: 2.75rem; }
+
+  .timeline { padding-left: 1rem; }
+  .timeline-item::before { left: -1rem; }
+
+  .edu-item { flex-direction: column; gap: 0.15rem; }
+
+  .post-nav { grid-template-columns: 1fr; }
+  .post-nav-link.align-right { text-align: left; align-items: flex-start; }
+
+  .post-title { font-size: 1.6rem; }
+  .page-header h1 { font-size: 1.6rem; }
+}
+
+@media (max-width: 400px) {
+  .hero-links { gap: 0.4rem; }
+  .hero-links a { padding: 0.32rem 0.7rem; }
+  .footer-inner { flex-direction: column; align-items: flex-start; }
+  .timeline-header { flex-direction: column; align-items: flex-start; gap: 0.3rem; }
+}

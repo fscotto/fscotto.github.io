@@ -1,0 +1,9 @@
+{{- if and site.Params.showGithubChart site.Params.githubUsername site.Params.primaryColor }}
+<section class="cv-section" id="github-activity">
+  <h2 class="section-title">GitHub activity</h2>
+  <div class="commit">
+    <img src="https://ghchart.rshah.org/{{ site.Params.primaryColor | replaceRE "^#" "" }}/{{ site.Params.githubUsername }}"
+         alt="GitHub contribution graph for {{ site.Params.githubUsername }}" loading="lazy">
+  </div>
+</section>
+{{- end }}
